@@ -1,0 +1,15 @@
+{
+  "language.fa": "ꜰᴀ (🇮🇷)",
+  "language.en": "ᴇɴ (🇺🇸)",
+  "language.ar": "ᴀʀ (🇸🇦)",
+  "language.es": "ᴇꜱ (🇪🇸)",
+  "header.title": "Atlas Panel",
+  "header.search": "Search...",
+  "header.sidebar.account": "Account",
+  "landing.ghost.text1": "Welcome To Atlas Panel.",
+  "landing.ghost.text2": "Click the button below to log in/create an account.",
+  "landing.ghost.button": "Login",
+  "landing.user.button": "Go To Dashboard",
+  "404.paragraph": "Sorry we couldn't find the page you're looking for",
+  "404.button": "Back To Home Page"
+}
